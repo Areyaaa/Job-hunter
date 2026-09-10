@@ -70,14 +70,6 @@ Server menyediakan endpoint:
 - `GET /scheduler/status`
 - `POST /scheduler/trigger` (trigger scraping sekarang)
 
-## Catatan Git (PENTING)
-File yang **jangan** dipush ke GitHub:
-- `.env` (credential)
-- `cv/*.pdf` (CV pribadi)
-- `logs/*.log`
-- `venv/`, `__pycache__/`, dll.
-
-Sudah ada aturan di `.gitignore` untuk menghindari itu.
 
 ## License
 MIT (atau sesuaikan sesuai preferensi Anda)
